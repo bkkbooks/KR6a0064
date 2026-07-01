@@ -1,0 +1,51 @@
+canonical_identifier: bkk:krp/KR6a0064/v1
+canonical_location: https://kanripo.org/bkk/KR6a0064/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 瞻婆比丘經
+  identifiers:
+    alt_id:
+    - T01n0064
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T01/T01n0064.xml
+    old_id: T01n0064
+  edition:
+    short: bkk
+editions:
+- short: 宋
+  label: 宋
+  source_xml_id: wit1
+- short: 元
+  label: 元
+  source_xml_id: wit2
+- short: 明
+  label: 明
+  source_xml_id: wit3
+- short: 大
+  label: 大
+  source_xml_id: wit.orig
+- short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6a0064_000.yaml, hash: 'sha256:df518e1a58ace72c4c80cc7bfc079f378d75c3a002b3ed38357d48bbff24884d'}
+  - {seq: 1, filename: KR6a0064_001.yaml, hash: 'sha256:4233b497e20da90395448ff1d5fd7546b9cbf7ee4f75502fd60433f0d518354b'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6a0064_001.markers.yaml, hash: 'sha256:141fe77addbd2cbe17fc6749102e9428217a55f0ed50c9ca9b961f2faeede735'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6a0064_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 1330
+  label: 佛說瞻婆比丘經
+  type: juan
+  level: 1
+hash: sha256:00d787a8f941a9328e3fb432fd4218c7ed1db26f0ed63f047900bd6d50b9a73b
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
