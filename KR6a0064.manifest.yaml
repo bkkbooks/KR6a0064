@@ -31,9 +31,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6a0064_000.yaml, hash: 'sha256:df518e1a58ace72c4c80cc7bfc079f378d75c3a002b3ed38357d48bbff24884d'}
-  - {seq: 1, filename: KR6a0064_001.yaml, hash: 'sha256:4233b497e20da90395448ff1d5fd7546b9cbf7ee4f75502fd60433f0d518354b'}
+  - {seq: 1, filename: KR6a0064_001.yaml, hash: 'sha256:2ef06e70a6f6eff6e5d51f19e0954af4c70c4e4bcfc17913079ab2f5c635382e'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6a0064_001.markers.yaml, hash: 'sha256:141fe77addbd2cbe17fc6749102e9428217a55f0ed50c9ca9b961f2faeede735'}
+  - {seq: 0, role: markers, filename: assets/KR6a0064_000.markers.yaml, hash: 'sha256:d994f0612a81156177646a052f629f0118532a58763b26ce28f4728eefdb79c4'}
+  - {seq: 1, role: markers, filename: assets/KR6a0064_001.markers.yaml, hash: 'sha256:2192409a0ff59f69f5b45a80e0193ecf8ab686ffc8b48aa21bdb3826f6f49780'}
 table_of_contents:
 - ref:
     seq: 1
@@ -45,7 +46,4 @@ table_of_contents:
   label: 佛說瞻婆比丘經
   type: juan
   level: 1
-hash: sha256:00d787a8f941a9328e3fb432fd4218c7ed1db26f0ed63f047900bd6d50b9a73b
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:9be8ab3fda3b5058cfa83be48cd343d90dbeab078732932ed60d70159ae37269
