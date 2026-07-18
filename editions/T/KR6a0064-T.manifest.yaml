@@ -22,7 +22,7 @@ assets:
   - {seq: 0, filename: KR6a0064_000-T.yaml, hash: 'sha256:df518e1a58ace72c4c80cc7bfc079f378d75c3a002b3ed38357d48bbff24884d'}
   - {seq: 1, filename: KR6a0064_001-T.yaml, hash: 'sha256:2ef06e70a6f6eff6e5d51f19e0954af4c70c4e4bcfc17913079ab2f5c635382e'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6a0064_000-T.markers.yaml, hash: 'sha256:a05e4055fdbe554b86582c87aecc3191772b805b270feda982acb639f69758e9'}
+  - {seq: 0, role: markers, filename: assets/KR6a0064_000-T.markers.yaml, hash: 'sha256:6317546ae762cb9096b2bd8bcde2053ed846a350540022f1e5e612cb347fe35f'}
   - {seq: 1, role: markers, filename: assets/KR6a0064_001-T.markers.yaml, hash: 'sha256:17815e958575a847f8b1bea71c5f523c542c399fe9b831cf645eb938384f2949'}
 table_of_contents:
 - ref:
@@ -35,4 +35,4 @@ table_of_contents:
   label: 佛說瞻婆比丘經
   type: juan
   level: 1
-hash: sha256:82e85408bccf51f630771b773eb236f08234cdc577985f4582fad6892267f89a
+hash: sha256:078dec53d328449d7761ed76ca9c765dc83e3cd769c646fa53884796d7682056
